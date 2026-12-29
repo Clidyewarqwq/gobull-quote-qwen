@@ -2,7 +2,7 @@
 
 This repository contains the X post for the GoBull.ai waitlist quote.
 
-The X post URL is: https://x.com/wangchangqwq/status/2137801671107617233
+The X post URL is: https://x.com/wangchangqwq/status/2137805837888606610
 
 ## Badges
 
